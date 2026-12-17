@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech, Forensics & Hardware Systems Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">SYS<span>//</span>DEV</div>
+            <ul class="nav-links">
+                <li><a href="index.html">About</a></li>
+                <li><a href="#skills">Domains</a></li>
+                <li><a href="#projects">Projects & Repairs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle Theme">Light Mode</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <p class="terminal-prompt">root@kali:~# ./whoami</p>
+            <h1>Systems Analyst, Security Researcher & Hardware Technician</h1>
+            <p class="subtitle">
+                Bridging low-level mobile firmware recovery, digital forensics, and full-stack systems architecture.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn primary">Explore Work</a>
+                <a href="#contact" class="btn secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Domains -->
+    <section id="skills" class="container">
+        <h2>Core Technical Domains</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Mobile Servicing & Firmware</h3>
+                <p>Bootloader unlocking, Magisk root patching, partition flashing, and Unisoc/Spreadtrum diagnostics via ADB, Fastboot, and SPD Research tools.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Cybersecurity & Forensics</h3>
+                <p>Disk imaging (FTK Imager), chain-of-custody analysis, SQLi & cookie security auditing, RSA cryptography, and CTF reverse engineering.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Systems Analysis & Web</h3>
+                <p>Enterprise ERP modeling, UI/UX prototyping in Figma, dual-boot Linux/Windows administration, and responsive HTML/CSS/JS development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filterable Projects & Case Studies -->
+    <section id="projects" class="container">
+        <h2>Featured Case Studies & Labs</h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="repairs">Hardware & Firmware</button>
+            <button class="filter-btn" data-filter="security">Security & Forensics</button>
+            <button class="filter-btn" data-filter="systems">Systems & Web</button>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card" data-category="repairs">
+                <span class="tag">Firmware & Root</span>
+                <h3>Unisoc A665L Bootloader & Recovery</h3>
+                <p>Resolved low-level firmware corruption, unlocked the bootloader, and patched boot images using Magisk, ADB/Fastboot, and SPD flashing suites.</p>
+            </article>
+
+            <article class="project-card" data-category="security">
+                <span class="tag">Digital Forensics</span>
+                <h3>Forensic Disk Imaging & USB Audit</h3>
+                <p>Acquired bit-stream forensic images using FTK Imager, extracted Windows registry USB device timestamps, and documented chain-of-custody logs.</p>
+            </article>
+
+            <article class="project-card" data-category="systems">
+                <span class="tag">Systems Architecture</span>
+                <h3>AR-Integrated Enterprise ERP Prototype</h3>
+                <p>Designed modular system workflows, Gantt schedules, and interactive Figma UI components for an academic resource and loan management platform.</p>
+            </article>
+
+            <article class="project-card" data-category="repairs">
+                <span class="tag">OS & Hardware</span>
+                <h3>UEFI Dual-Boot & Driver Provisioning</h3>
+                <p>Engineered a clean UEFI/GPT dual-boot environment (Windows 11 + Kali Linux), resolving GRUB bootloader conflicts and enterprise chipset drivers.</p>
+            </article>
+
+            <article class="project-card" data-category="security">
+                <span class="tag">Offensive Security</span>
+                <h3>CTF Cryptography & Script Deobfuscation</h3>
+                <p>Analyzed multi-stage PowerShell/cURL downloader payloads, solved RSA modulus vulnerabilities, and audited web session cookie flags.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container contact-section">
+        <h2>Initialize Connection</h2>
+        <p>Available for systems analysis consulting, security audits, and hardware/software troubleshooting.</p>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="4" placeholder="Project or diagnostic details..." required></textarea>
+            <button type="submit" class="btn primary">Send Transmission</button>
+        </form>
+        <p id="form-status" class="status-msg"></p>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> SYS//DEV Portfolio. Built with Semantic HTML, CSS & Vanilla JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
